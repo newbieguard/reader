@@ -1,0 +1,89 @@
+/*
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/.
+ * This Source Code Form is "Incompatible With Secondary Licenses", as
+ * defined by the Mozilla Public License, v. 2.0.
+ */
+
+@import "./theme/light.css";
+@import "./theme/dark.css";
+@import "./icons/icons.css";
+@import "./common/input.css";
+@import "./common/main.css";
+@import "./page/listpage.css";
+@import "./page/readpage.css";
+@import "./page/flipreadpage.css";
+@import "./page/scrollreadpage.css";
+@import "./page/configpage.css";
+
+/* URL导入弹窗美化 */
+.url-import-mask {
+	position: fixed;
+	left: 0; top: 0; right: 0; bottom: 0;
+	background: rgba(0,0,0,0.3);
+	z-index: 9998;
+}
+.url-import-modal {
+	position: fixed;
+	left: 50%; top: 50%;
+	transform: translate(-50%, -50%);
+	background: #fff;
+	border-radius: 10px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+	padding: 32px 24px 20px 24px;
+	z-index: 9999;
+	min-width: 280px;
+	max-width: 90vw;
+	text-align: center;
+}
+.url-import-title {
+	font-size: 1.2em;
+	font-weight: bold;
+	margin-bottom: 18px;
+}
+.url-import-input {
+	width: 90%;
+	padding: 8px 12px;
+	font-size: 1em;
+	border: 1px solid #bbb;
+	border-radius: 6px;
+	margin-bottom: 16px;
+	outline: none;
+	transition: border-color 0.2s;
+}
+.url-import-input:focus {
+	border-color: #0078d7;
+}
+.url-import-input-error {
+	border-color: #e00;
+	background: #fff0f0;
+}
+.url-import-actions {
+	display: flex;
+	justify-content: center;
+	gap: 16px;
+	margin-bottom: 10px;
+}
+.url-import-actions button {
+	padding: 6px 18px;
+	font-size: 1em;
+	border-radius: 6px;
+	border: none;
+	background: #0078d7;
+	color: #fff;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+.url-import-actions button.url-import-cancel {
+	background: #bbb;
+}
+.url-import-actions button:disabled {
+	background: #aaa;
+	cursor: not-allowed;
+}
+.url-import-tip {
+	color: #888;
+	font-size: 0.95em;
+	margin-top: 8px;
+}
